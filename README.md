@@ -66,13 +66,13 @@
 
 Samsara is a leading connected operations platform for physical operations industries including transportation, logistics, construction, field services, and energy. The Samsara REST API provides programmatic access to fleet telematics, driver safety, compliance (ELD/HOS), vehicle diagnostics, route management, industrial IoT sensors, and workforce management. With over two million connected devices, the platform offers real-time GPS tracking, AI-powered safety cameras, digital inspection forms (DVIRs), IFTA reporting, and data streaming via webhooks and Kafka. Base URL: https://api.samsara.com. Authentication uses Bearer tokens with OAuth 2.0 support.
 
-**Areas:** Asset Tracking · Connected Operations · ELD · Fleet Management · GPS Tracking · IoT · Logistics · Safety · Telematics · Transportation · Fleet
+**Areas:** Asset Tracking · Connected Operations · ELD · Fleet Management · GPS Tracking · IoT · Logistics · Safety · Telematics · Transportation
 
 ## Samsara on APIs.io
 
 Everything profiled for Samsara is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/samsara/](https://apis.io/providers/samsara/)** — or go straight to one of the APIs or properties below.
 
-### APIs (90)
+### APIs (98)
 
 - [Samsara Activity API](https://apis.io/apis/samsara/samsara-activity-api/) — The Activity API from Samsara — 1 operation(s) for activity.
 - [Samsara Addresses API](https://apis.io/apis/samsara/samsara-addresses-api/) — The Addresses API from Samsara — 2 operation(s) for addresses.
@@ -164,24 +164,55 @@ Everything profiled for Samsara is published on APIs.io rather than in this repo
 - [Samsara Vehicles API](https://apis.io/apis/samsara/samsara-vehicles-api/) — The Vehicles API from Samsara — 14 operation(s) for vehicles.
 - [Samsara Vision API](https://apis.io/apis/samsara/samsara-vision-api/) — The Vision API from Samsara — 6 operation(s) for vision.
 - [Samsara Webhooks API](https://apis.io/apis/samsara/samsara-webhooks-api/) — The Webhooks API from Samsara — 2 operation(s) for webhooks.
+- [Samsara Beta APIs API](https://apis.io/apis/samsara/samsara-beta-apis-api/) — Endpoints in this section are in beta. This means that developers should **NOT** rely on these APIs to build business critical applications. The goal is to…
+- [Samsara Camera Media API](https://apis.io/apis/samsara/samsara-camera-media-api/) — The Camera Media API from Samsara, for camera media.
+- [Samsara Carrier Proposed Assignments API](https://apis.io/apis/samsara/samsara-carrier-proposed-assignments-api/) — Carriers (fleet managers) can propose vehicle, trailer, and shipping assignments to Drivers through the Carrier Proposed Assignments API. This set of APIs…
+- [Samsara Driver Vehicle-Assignments API](https://apis.io/apis/samsara/samsara-driver-vehicle-assignments-api/) — The Driver Vehicle-Assignments API from Samsara, for driver vehicle-assignments.
+- [Samsara IFTA API](https://apis.io/apis/samsara/samsara-ifta-api/) — The IFTA API from Samsara, for ifta.
+- [Samsara Preview APIs API](https://apis.io/apis/samsara/samsara-preview-apis-api/) — Endpoints in this section are in Preview. These APIs are not functional and are instead for soliciting feedback from our API users on the intended design of…
+- [Samsara Tachograph (EU Only) API](https://apis.io/apis/samsara/samsara-tachograph-eu-only-api/) — Pull tachograph cards and parsed tachograph activity data from both drivers and vehicles. Related Guide: [Tachograph](doc:tachograph-guide)
+- [Samsara Vehicle Driver-Assignments API](https://apis.io/apis/samsara/samsara-vehicle-driver-assignments-api/) — The Vehicle Driver-Assignments API from Samsara, for vehicle driver-assignments.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### GraphQL (1)
+#### Agentic access (1)
 
-GraphQL schemas.
+Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Moved to /providers/samsara/](https://apis.io/graphqls/samsara/samsara-graphql/)
+- [Samsara Agentic Access](https://apis.io/agentic-access/samsara/samsara-agentic-access/)
 
-#### JSON Schema (3)
+#### JSON Schema (117)
 
 The data models the API reads and writes.
 
-- [Samsara Driver](https://apis.io/schemas/samsara/samsara-driver/)
-- [Samsara Safety Event](https://apis.io/schemas/samsara/samsara-safety-event/)
-- [Samsara Vehicle](https://apis.io/schemas/samsara/samsara-vehicle/)
+- [AddressResponse](https://apis.io/schemas/samsara/samsara-address-response/)
+- [AempEquipmentGetAempEquipmentListResponseBody](https://apis.io/schemas/samsara/samsara-aemp-equipment-get-aemp-equipment-list-response-body/)
+- [AlertsGetConfigurationsResponseBody](https://apis.io/schemas/samsara/samsara-alerts-get-configurations-response-body/)
+- [AlertsPatchConfigurationsRequestBody](https://apis.io/schemas/samsara/samsara-alerts-patch-configurations-request-body/)
+- [AlertsPatchConfigurationsResponseBody](https://apis.io/schemas/samsara/samsara-alerts-patch-configurations-response-body/)
+- [AlertsPostConfigurationsRequestBody](https://apis.io/schemas/samsara/samsara-alerts-post-configurations-request-body/)
+- [AlertsPostConfigurationsResponseBody](https://apis.io/schemas/samsara/samsara-alerts-post-configurations-response-body/)
+- [AssetCreate](https://apis.io/schemas/samsara/samsara-asset-create/)
+- [AssetDataOutputsPatchAssetDataOutputsRequestBody](https://apis.io/schemas/samsara/samsara-asset-data-outputs-patch-asset-data-outputs-request-body/)
+- [AssetDataOutputsPatchAssetDataOutputsResponseBody](https://apis.io/schemas/samsara/samsara-asset-data-outputs-patch-asset-data-outputs-response-body/)
+- [AssetPatch](https://apis.io/schemas/samsara/samsara-asset-patch/)
+- [AssetsCreateAssetRequestBody](https://apis.io/schemas/samsara/samsara-assets-create-asset-request-body/)
+- [AssetsCreateAssetResponseBody](https://apis.io/schemas/samsara/samsara-assets-create-asset-response-body/)
+- [AssetsUpdateAssetRequestBody](https://apis.io/schemas/samsara/samsara-assets-update-asset-request-body/)
+- [AssetsUpdateAssetResponseBody](https://apis.io/schemas/samsara/samsara-assets-update-asset-response-body/)
+- [AttributeExpandedResponse](https://apis.io/schemas/samsara/samsara-attribute-expanded-response/)
+- [CarrierProposedAssignmentResponse](https://apis.io/schemas/samsara/samsara-carrier-proposed-assignment-response/)
+- [ContactResponse](https://apis.io/schemas/samsara/samsara-contact-response/)
+- [CreateAddressRequest](https://apis.io/schemas/samsara/samsara-create-address-request/)
+- [CreateAttributeRequest](https://apis.io/schemas/samsara/samsara-create-attribute-request/)
+- [CreateCarrierProposedAssignmentRequest](https://apis.io/schemas/samsara/samsara-create-carrier-proposed-assignment-request/)
+- [CreateContactRequest](https://apis.io/schemas/samsara/samsara-create-contact-request/)
+- [CreateDriverRequest](https://apis.io/schemas/samsara/samsara-create-driver-request/)
+- [CreateDvirRequest](https://apis.io/schemas/samsara/samsara-create-dvir-request/)
+- [CustomReportsGetCustomReportConfigsResponseBody](https://apis.io/schemas/samsara/samsara-custom-reports-get-custom-report-configs-response-body/)
+- …and 92 more published on APIs.io
 
 #### JSON Structure (2)
 
@@ -247,10 +278,11 @@ Spectral rulesets for the provider's contracts.
 - [Samsara — jsonschema rules](https://apis.io/rules/samsara/samsara-jsonschema-spectral-rules/)
 - [Samsara API Rules](https://apis.io/rules/samsara/samsara-rules/)
 
-#### Security (1)
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
+- [Samsara Authentication](https://apis.io/security/samsara/samsara-authentication/)
 - [Samsara Domain Security](https://apis.io/security/samsara/samsara-domain-security/)
 
 #### Plans and pricing (1)
@@ -277,23 +309,28 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.samsara.com/)
 - [Documentation](https://developers.samsara.com/)
+- [Getting started](https://www.samsara.com/guides/your-partner-for-the-road-ahead/onboarding-and-support)
+- [Pricing](https://www.samsara.com/resources/plans)
+- [Support](https://www.samsara.com/support/contact)
 - [Blog](https://www.samsara.com/blog)
+- [Security](https://www.samsara.com/legal/security)
+- [Privacy policy](https://www.samsara.com/company/privacy)
 - [GitHub](https://github.com/samsarahq)
 
 ## API Evangelist rating
 
-**Kin Score 31.8** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 34.4** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 80.4 |
-| Contract quality | 61.7 |
+| Discoverability | 73.2 |
+| Contract quality | 74.3 |
 | Contract governance | 27.3 |
-| Operational transparency | 10.5 |
-| Developer ergonomics | 13.1 |
-| Access clarity | 7.9 |
+| Operational transparency | 11.9 |
+| Developer ergonomics | 19.0 |
+| Access clarity | 6.4 |
 
-**Agent readiness 18.6** — agent-aware
+**Agent readiness 22.3** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -304,7 +341,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
-| OpenAPI Examples | partial |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -316,8 +353,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 10.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/samsara/](https://apis.io/providers/samsara/).
 

@@ -177,19 +177,26 @@ Everything profiled for Samsara is published on APIs.io rather than in this repo
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Samsara Webhooks](https://apis.io/asyncapis/samsara/samsara-webhooks/)
+
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Samsara Agentic Access](https://apis.io/agentic-access/samsara/samsara-agentic-access/)
 
-#### JSON Schema (117)
+#### JSON Schema (192)
 
 The data models the API reads and writes.
 
 - [AddressResponse](https://apis.io/schemas/samsara/samsara-address-response/)
 - [AempEquipmentGetAempEquipmentListResponseBody](https://apis.io/schemas/samsara/samsara-aemp-equipment-get-aemp-equipment-list-response-body/)
 - [AlertsGetConfigurationsResponseBody](https://apis.io/schemas/samsara/samsara-alerts-get-configurations-response-body/)
+- [AlertsGetIncidentsResponseBody](https://apis.io/schemas/samsara/samsara-alerts-get-incidents-response-body/)
 - [AlertsPatchConfigurationsRequestBody](https://apis.io/schemas/samsara/samsara-alerts-patch-configurations-request-body/)
 - [AlertsPatchConfigurationsResponseBody](https://apis.io/schemas/samsara/samsara-alerts-patch-configurations-response-body/)
 - [AlertsPostConfigurationsRequestBody](https://apis.io/schemas/samsara/samsara-alerts-post-configurations-request-body/)
@@ -200,19 +207,18 @@ The data models the API reads and writes.
 - [AssetPatch](https://apis.io/schemas/samsara/samsara-asset-patch/)
 - [AssetsCreateAssetRequestBody](https://apis.io/schemas/samsara/samsara-assets-create-asset-request-body/)
 - [AssetsCreateAssetResponseBody](https://apis.io/schemas/samsara/samsara-assets-create-asset-response-body/)
+- [AssetsInputsGetAssetsInputsResponseBody](https://apis.io/schemas/samsara/samsara-assets-inputs-get-assets-inputs-response-body/)
 - [AssetsUpdateAssetRequestBody](https://apis.io/schemas/samsara/samsara-assets-update-asset-request-body/)
 - [AssetsUpdateAssetResponseBody](https://apis.io/schemas/samsara/samsara-assets-update-asset-response-body/)
 - [AttributeExpandedResponse](https://apis.io/schemas/samsara/samsara-attribute-expanded-response/)
+- [body_1](https://apis.io/schemas/samsara/samsara-body-1/)
+- [body_6](https://apis.io/schemas/samsara/samsara-body-6/)
 - [CarrierProposedAssignmentResponse](https://apis.io/schemas/samsara/samsara-carrier-proposed-assignment-response/)
+- [CoachingSessionsGetCoachingSessionsResponseBody](https://apis.io/schemas/samsara/samsara-coaching-sessions-get-coaching-sessions-response-body/)
 - [ContactResponse](https://apis.io/schemas/samsara/samsara-contact-response/)
 - [CreateAddressRequest](https://apis.io/schemas/samsara/samsara-create-address-request/)
 - [CreateAttributeRequest](https://apis.io/schemas/samsara/samsara-create-attribute-request/)
-- [CreateCarrierProposedAssignmentRequest](https://apis.io/schemas/samsara/samsara-create-carrier-proposed-assignment-request/)
-- [CreateContactRequest](https://apis.io/schemas/samsara/samsara-create-contact-request/)
-- [CreateDriverRequest](https://apis.io/schemas/samsara/samsara-create-driver-request/)
-- [CreateDvirRequest](https://apis.io/schemas/samsara/samsara-create-dvir-request/)
-- [CustomReportsGetCustomReportConfigsResponseBody](https://apis.io/schemas/samsara/samsara-custom-reports-get-custom-report-configs-response-body/)
-- …and 92 more published on APIs.io
+- …and 167 more published on APIs.io
 
 #### JSON Structure (2)
 
@@ -310,8 +316,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.samsara.com/)
 - [Documentation](https://developers.samsara.com/)
 - [Getting started](https://www.samsara.com/guides/your-partner-for-the-road-ahead/onboarding-and-support)
+- [API reference](https://developers.samsara.com/docs/openapi-spec.md)
 - [Pricing](https://www.samsara.com/resources/plans)
 - [Support](https://www.samsara.com/support/contact)
+- [Changelog](https://developers.samsara.com/changelog)
 - [Blog](https://www.samsara.com/blog)
 - [Security](https://www.samsara.com/legal/security)
 - [Privacy policy](https://www.samsara.com/company/privacy)
